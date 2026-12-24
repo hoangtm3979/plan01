@@ -1,6 +1,6 @@
 # AI Projects & Industry Experience / Đồ án AI và kinh nghiệm doanh nghiệp
 
-**Trương Minh Hoàng · AI Engineer Portfolio**
+**Trương Minh Hoàng · Applied Data & Commerce Portfolio**
 
 Tôi phát triển các đồ án về Machine Learning, RAG và hệ thống hỗ trợ quyết định, gắn với mối quan tâm về thương mại điện tử và phân tích rủi ro. Mỗi dự án có phần giới thiệu ngắn, vai trò của tôi và liên kết tới mã, notebook hoặc tài liệu thiết kế.
 
