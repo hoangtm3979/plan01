@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1400" height="340" viewBox="0 0 1400 340" role="img" aria-labelledby="title desc">
-  <title id="title">Trương Minh Hoàng — AI Engineer Portfolio</title>
-  <desc id="desc">AI engineering, machine learning, retrieval and decision support, informed by business experience.</desc>
+  <title id="title">Trương Minh Hoàng — Commerce Analytics</title>
+  <desc id="desc">Commerce analytics and applied machine learning.</desc>
   <defs>
     <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#102238"/><stop offset="1" stop-color="#101A2B"/></linearGradient>
     <radialGradient id="glow"><stop stop-color="#32C4C0" stop-opacity=".14"/><stop offset="1" stop-color="#32C4C0" stop-opacity="0"/></radialGradient>
@@ -10,9 +10,9 @@
   <rect width="1400" height="340" rx="20" fill="url(#grid)"/>
   <ellipse cx="1150" cy="150" rx="330" ry="270" fill="url(#glow)"/>
   <rect x="62" y="62" width="44" height="4" rx="2" fill="#46D0C8"/>
-  <text x="120" y="69" fill="#9CB9CB" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" letter-spacing="3">LEARNING · BUILDING · EVALUATING</text>
+  <text x="120" y="69" fill="#9CB9CB" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" letter-spacing="3">COMMERCE · GROWTH · ANALYTICS</text>
   <text x="62" y="151" fill="#F2F7FA" font-family="DejaVu Sans, Arial, sans-serif" font-size="56" font-weight="700">Trương Minh Hoàng</text>
-  <text x="65" y="198" fill="#C4D6E1" font-family="DejaVu Sans, Arial, sans-serif" font-size="23">AI Engineer Portfolio · Applied ML &amp; Decision Support</text>
+  <text x="65" y="198" fill="#C4D6E1" font-family="DejaVu Sans, Arial, sans-serif" font-size="23">Commerce Analytics · Applied ML &amp; Decision Support</text>
   <g font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#D6E4EC">
     <rect x="64" y="244" width="184" height="36" rx="18" fill="#20394C"/><text x="156" y="267" text-anchor="middle">Machine Learning</text>
     <rect x="260" y="244" width="152" height="36" rx="18" fill="#20394C"/><text x="336" y="267" text-anchor="middle">RAG &amp; NLP</text>
